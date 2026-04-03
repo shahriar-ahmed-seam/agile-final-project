@@ -11,6 +11,6 @@ assignees: ''
 **So that** [benefit]
 
 ### Acceptance Criteria
-**Given** [context]  
-**When** [action]  
-**Then** [outcome]
+**Given** a product exists in the catalog  
+**When** I request the product details  
+**Then** the system returns the correct product information
